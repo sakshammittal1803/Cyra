@@ -1,0 +1,33 @@
+<svg width="1024" height="768" viewBox="0 0 1024 768" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Menstrual Phase - Pink/Rose background with moon -->
+  <defs>
+    <radialGradient id="menstrualBg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#FFE5E5;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#FFD6D6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFC7C7;stop-opacity:1" />
+    </radialGradient>
+    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:0.8" />
+      <stop offset="70%" style="stop-color:#FFE5E5;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#FFD6D6;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1024" height="768" fill="url(#menstrualBg)"/>
+  
+  <!-- Decorative flowing lines -->
+  <path d="M-50 200 Q 200 150, 400 200 T 800 200 T 1200 200" stroke="#FFB8B8" stroke-width="2" fill="none" opacity="0.3"/>
+  <path d="M-50 350 Q 250 300, 500 350 T 900 350 T 1200 350" stroke="#FFB8B8" stroke-width="2" fill="none" opacity="0.3"/>
+  <path d="M-50 500 Q 300 450, 600 500 T 1000 500 T 1200 500" stroke="#FFB8B8" stroke-width="2" fill="none" opacity="0.3"/>
+  
+  <!-- Moon with glow -->
+  <circle cx="512" cy="300" r="180" fill="url(#moonGlow)"/>
+  <circle cx="512" cy="300" r="100" fill="#FFE5E5" opacity="0.6"/>
+  <circle cx="512" cy="300" r="90" fill="#FFFFFF" opacity="0.4"/>
+  
+  <!-- Moon craters -->
+  <circle cx="490" cy="280" r="12" fill="#FFD6D6" opacity="0.3"/>
+  <circle cx="530" cy="310" r="8" fill="#FFD6D6" opacity="0.3"/>
+  <circle cx="505" cy="320" r="6" fill="#FFD6D6" opacity="0.3"/>
+</svg>
